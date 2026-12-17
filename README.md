@@ -10,6 +10,19 @@ Built for **Hack With Hyderabad 4.0**.
 ## 🖥️ Application Preview
 
 ![IncidentMind AI Dashboard](screenshots/homepage.png)
+## 🎥 Project Demo
+
+Watch IncidentMind AI in action:
+
+[▶️ Watch the Demo Video](https://drive.google.com/file/d/1YHiQSCRG1_LjS8DQJIWyeVLNUAdQ3SB8/view?usp=drivesdk)
+
+The demo covers:
+- Incident creation and AI-powered triage.
+- Five-agent orchestration.
+- Historical memory retrieval.
+- Human-approved remediation.
+- Resolution verification.
+- Monitoring and analytics.
 
 ## 🌟 Key Features
 
