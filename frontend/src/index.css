@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #060b16;
+  --bg-sidebar: #080f1e;
+  --bg-surface: #0c1527;
+  --bg-surface-elevated: #111d35;
+  --border-subtle: rgba(148, 163, 184, 0.14);
+  --border-active: rgba(56, 189, 248, 0.35);
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --accent-primary: #0ea5e9;
+  --accent-secondary: #3b82f6;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-[#060b16] text-slate-100 antialiased selection:bg-sky-500/25 selection:text-sky-100;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    @apply outline-2 outline-offset-2 outline-sky-400;
+  }
+}
+
+.agent-grid-bg {
+  background-image:
+    radial-gradient(circle at 15% 0%, rgba(14, 165, 233, 0.07), transparent 40%),
+    radial-gradient(circle at 88% 8%, rgba(59, 130, 246, 0.06), transparent 36%),
+    linear-gradient(to right, rgba(148, 163, 184, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(148, 163, 184, 0.03) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 44px 44px, 44px 44px;
+}
+
+.agent-card {
+  @apply rounded-xl border border-slate-800/90 bg-[#0c1527]/95 backdrop-blur-sm shadow-lg shadow-black/25 transition-colors duration-150;
+}
+
+.agent-card-glow:hover {
+  @apply border-sky-500/35;
+}
+
+.enterprise-panel {
+  @apply rounded-xl border border-slate-800/90 bg-[#0c1527] shadow-lg shadow-black/20;
+}
