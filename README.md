@@ -7,6 +7,9 @@
 Built for **Hack With Hyderabad 4.0**.
 
 ---
+## 🖥️ Application Preview
+
+![IncidentMind AI Dashboard](screenshots/homepage.png)
 
 ## 🌟 Key Features
 
